@@ -1,8 +1,8 @@
 # GBNK619/btc-race-scalper
 
 [![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
-[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/GBNK619/GBNK619/btc-race-scalper/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
-[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/GBNK619/GBNK619/btc-race-scalper/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/GBNK619/btc-race-scalper/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/GBNK619/btc-race-scalper/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A small Python bot that trades cbBTC against USDC on one minute bars in the make.fun BTC scalp race. It starts with 1000 USDC of paper money, trades long only, and answers every bar with at most one order.
 
